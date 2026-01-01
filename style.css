@@ -1,0 +1,74 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+h1{
+  color: rgb(215, 243, 150);
+  border-radius: 5px 5px;
+  border-color: rgb(104, 86, 64);
+  box-sizing: border-box;
+  background-color: rgb(155, 79, 110);
+  background-image: linear-gradient(rgba(139, 69, 19, 0.5), rgba(224, 32, 144, 0.5));
+  text-align: center;
+  text-decoration:underline;
+  padding:10px;
+  font-size: xx-large;
+  
+}
+.navbar {
+  background-color:  rgba(224, 32, 144, 0.5);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  height: 60px;
+  padding: 0 40px;
+
+  border-top: 3px solid rgb(112, 8, 62);
+  border-bottom: 0px solid rgb(96, 14, 14);
+
+  box-sizing: border-box;
+}
+.nav-menu {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+.nav-menu li{
+  margin-right: 25px;
+}
+.navbar a {
+  color: rgb(111, 25, 72);        
+}
+
+.nav-menu li a{
+  font-color: rgb(215, 243, 150);
+  text-decoration:none;
+  font-size: 25px;
+  font-weight: 500;
+  padding: 20px 5px;
+  display: inline-block;
+}
+.nav-menu li a:hover{
+  background-color: #974646;
+}
+h2{
+  color:  rgb(111, 25, 72);
+  text-align: center;
+  font-size: 30px;
+  padding-top: 10px;
+}
+p{
+  color:  rgb(111, 25, 72);
+  text-align: center;
+  font-size: 25px;
+  width: 70%;
+  padding-left: 200px;
+}
+footer{
+  box-sizing: border-box;
+  background-color: rgba(224, 32, 144, 0.5);
+  color: #c6a9a9;
+}
